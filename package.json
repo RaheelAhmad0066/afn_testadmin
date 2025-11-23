@@ -1,0 +1,12 @@
+{
+  "name": "afn-test-admin",
+  "version": "1.0.0",
+  "description": "Flutter Admin Dashboard",
+  "scripts": {
+    "build": "flutter pub get && flutter build web --release --base-href /"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
+
